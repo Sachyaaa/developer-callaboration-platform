@@ -1,7 +1,7 @@
-package model;
+package com.sachin.developer_collaboration_platform.model;
 
-import enums.Priority;
-import enums.Status;
+import com.sachin.developer_collaboration_platform.enums.Priority;
+import com.sachin.developer_collaboration_platform.enums.Status;
 import jakarta.persistence.*;
 import lombok.*;
 

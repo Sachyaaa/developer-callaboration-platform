@@ -1,4 +1,4 @@
-package model;
+package com.sachin.developer_collaboration_platform.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.EntityListeners;
@@ -24,5 +24,8 @@ public abstract class BaseAuditableEntity {
     @LastModifiedBy
     private LocalDateTime updatedAt;
 
+    private Boolean isDeleted;
+
+    private LocalDateTime deletedAt;
 
 }

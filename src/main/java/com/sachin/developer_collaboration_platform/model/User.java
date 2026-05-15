@@ -1,4 +1,4 @@
-package model;
+package com.sachin.developer_collaboration_platform.model;
 
 import jakarta.persistence.*;
 import lombok.*;
